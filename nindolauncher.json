@@ -1,15 +1,23 @@
 {
   "format": 1,
   "name": "Nindo",
-  "version": "1.21.0",
+  "version": "1.22.0",
   "minecraft": "1.20.1",
   "loader": "forge",
   "loaderVersion": "47.4.28",
   "note": "",
   "autoInstall": true,
   "required": true,
-  "updatedAt": "2026-11-29T02:18:05.000Z",
+  "updatedAt": "2026-11-29T05:40:00.000Z",
   "changelog": [
+    {
+      "version": "1.22.0",
+      "date": "2026-11-29T05:40:00.000Z",
+      "changes": [
+        "Nindo-1.27.0 →"
+      ],
+      "note": "Rinnegan: its moves now show next to your armor like the other eyes (R, Y, U and the new L key), with a slot above them showing the Six Paths path you're on (G / H to switch, Sneak + Y to use). Limbo moved to its own key (L). Chakra Receivers are now a weapon everyone with the Rinnegan gets: stab to jam chakra, right-click to throw a rod. Heavenly Starfall removed. Animal Path summons and the King of Hell are now about 15 blocks tall, and the animals stride over trees and buildings."
+    },
     {
       "version": "1.21.0",
       "date": "2026-11-29T02:18:05.000Z",
@@ -311,8 +319,8 @@
       "version": "",
       "fileName": "Nindo-1.27.0.jar",
       "url": "https://github.com/brady233/nindo-pack/releases/download/nindolauncher-mods/Nindo-1.27.0.jar",
-      "sha1": "cceff0392479b42445d106a5a6a0343b14f43be6",
-      "size": 56612681,
+      "sha1": "e5773fa9418cc4dcb36cb84f9b9235167a653166",
+      "size": 56648479,
       "source": "upload"
     },
     {
