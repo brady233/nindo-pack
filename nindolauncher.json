@@ -1,15 +1,23 @@
 {
   "format": 1,
   "name": "Nindo",
-  "version": "1.20.0",
+  "version": "1.21.0",
   "minecraft": "1.20.1",
   "loader": "forge",
   "loaderVersion": "47.4.28",
   "note": "",
   "autoInstall": true,
   "required": true,
-  "updatedAt": "2026-11-28T06:51:07.000Z",
+  "updatedAt": "2026-11-29T02:18:05.000Z",
   "changelog": [
+    {
+      "version": "1.21.0",
+      "date": "2026-11-29T02:18:05.000Z",
+      "changes": [
+        "Nindo-1.27.0 →"
+      ],
+      "note": "Rinnegan complete. Human Path pulls out the target's soul (a ghostly copy of them) - low enough and it kills. Animal Path summons Pain's animals in turn: a dog that splits when hit, a three-headed dog, a rhino that tramples, an ox that rams and throws, a crab that grabs, and a chameleon that turns you invisible. Preta Path: a clear forcefield that drinks in jutsu as chakra. New Chakra Receivers (black rods that pin and jam chakra), Limbo (shadows of you only you can see, using your weapons and jutsu) and Samsara of Heavenly Life (the King of Hell heals wounded allies - team, village and allied villages - with green spikes). New eye: Madara's Eternal Mangekyou (from an Obito-pattern Mangekyou) with Limbo, Tengai Shinsei and a genjutsu that catches everyone in front of you; Sasuke's Eternal stays as it was. Asura rockets rebuilt: new model, smooth homing flight, flame and smoke trail. Sharingan lock-on: hold right-click with the Sharingan on to lock and outline a target. Infinite Tsukuyomi view fixed, Tailed Beast Bomb charges in front of your head, crash fixes."
+    },
     {
       "version": "1.20.0",
       "date": "2026-11-28T06:51:07.000Z",
@@ -303,8 +311,8 @@
       "version": "",
       "fileName": "Nindo-1.27.0.jar",
       "url": "https://github.com/brady233/nindo-pack/releases/download/nindolauncher-mods/Nindo-1.27.0.jar",
-      "sha1": "96963cd883717619aebd55302cce3adf0b570863",
-      "size": 55097321,
+      "sha1": "cceff0392479b42445d106a5a6a0343b14f43be6",
+      "size": 56612681,
       "source": "upload"
     },
     {
